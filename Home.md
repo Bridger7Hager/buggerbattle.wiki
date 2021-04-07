@@ -1,0 +1,2 @@
+Welcome to the buggerbattle wiki!
+So me and my friend were thinking of a game and we thought of a online game called booker battle it will be a battle royale and try to make a search and destroy it wont be very good so dont make fun of it and it will have a battle pass skins and a shop it will be free with ingame purchases.
